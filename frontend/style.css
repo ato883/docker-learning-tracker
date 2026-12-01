@@ -1,0 +1,16 @@
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#182538;font-family:Arial,system-ui,sans-serif}
+header{background:#152942;color:white;padding:35px max(22px,calc((100% - 980px)/2));display:flex;justify-content:space-between;gap:20px;align-items:center}
+header small{color:#9dc5ff;font-weight:bold;letter-spacing:2px}h1{font-size:clamp(28px,4vw,40px);margin:9px 0}header p{color:#cbd6e4;margin:0}
+#status{border:1px solid #66809e;border-radius:20px;padding:9px 13px;font-size:13px}
+main{max-width:980px;margin:28px auto;padding:0 18px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-bottom:17px}
+.stats article,.panel,.lesson{background:white;border:1px solid #e0e7ef;border-radius:13px;padding:18px}
+.stats span{display:block;color:#66768a;font-size:13px}.stats b{font-size:29px;display:block;margin-top:7px}
+h2{font-size:20px;margin:0 0 14px}form{display:grid;gap:12px}label{display:grid;gap:6px;font-size:13px;font-weight:bold;color:#47576c}
+input,select,textarea{padding:11px;border:1px solid #cbd6e2;border-radius:8px;font:inherit;width:100%}
+button{background:#2864cf;color:white;border:0;border-radius:8px;padding:11px 15px;font-weight:bold;cursor:pointer}.light{background:#e8eef7;color:#243b58}
+#message{color:#167447;margin:0;font-size:13px}.listhead{display:flex;justify-content:space-between;align-items:center;margin:27px 0 12px;gap:12px}
+.listhead p{margin:0;color:#6a788a;font-size:13px}#lessons{display:grid;gap:11px}.lesson{display:flex;justify-content:space-between;gap:12px}
+.session{font-size:11px;color:#2864cf;font-weight:bold;text-transform:uppercase}.lesson code{display:block;background:#f0f4f8;padding:10px;border-radius:7px;margin:8px 0;color:#17365d;overflow-wrap:anywhere}
+.lesson p{color:#526176;font-size:14px;margin:0;white-space:pre-wrap}.actions{display:flex;gap:6px;align-items:flex-start}.actions button{font-size:12px;padding:8px 10px}.done{opacity:.62}.done code{text-decoration:line-through}
+.empty{text-align:center;padding:25px;color:#68788b;background:white;border-radius:10px}footer{text-align:center;color:#7c8998;font-size:12px;padding:24px}
+@media(max-width:620px){header{display:block}#status{display:inline-block;margin-top:15px}.stats{grid-template-columns:1fr}.lesson{display:block}.actions{margin-top:12px}}

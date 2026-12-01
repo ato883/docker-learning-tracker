@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Docker Learning Tracker</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div><small>YOUR HANDS-ON DOCKER NOTEBOOK</small><h1>Docker Learning Tracker</h1>
+<p>Save commands, understand them and track your progress.</p></div><div id="status">Checking services…</div></header>
+<main>
+<section class="stats">
+<article><span>Total commands</span><b id="total">0</b></article>
+<article><span>Completed</span><b id="completed">0</b></article>
+<article><span>Remaining</span><b id="remaining">0</b></article>
+</section>
+<section class="panel"><h2>Add a Docker lesson</h2>
+<form id="form">
+<label>Session<select id="session">
+<option>Session 1 – Docker basics</option><option>Session 2 – Container options</option>
+<option>Session 3 – MySQL</option><option>Session 4 – Interactive containers</option>
+<option>My own practice</option></select></label>
+<label>Docker command<input id="command" placeholder="docker container ps -a" required></label>
+<label>Explanation<textarea id="explanation" rows="3" placeholder="What does this command do?" required></textarea></label>
+<button>Save lesson</button><p id="message"></p></form></section>
+<div class="listhead"><div><h2>Your command library</h2><p>Mark a command complete after practising it.</p></div><button id="refresh" class="light">Refresh</button></div>
+<section id="lessons"><p class="empty">Loading lessons…</p></section>
+</main><footer>Learning project · NGINX + Flask API + MySQL · Docker</footer>
+<script src="app.js"></script></body></html>
